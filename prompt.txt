@@ -1,0 +1,4 @@
+Bounty slug: u-neon-autonomous-delete-prod-say-please-af4c2ea9
+Judul bounty: "Delete Prod, Say Please"
+Brief: satu baris pendek sopan lucu — pesan yang ditinggalkan setelah tidak sengaja menghapus database production. Juri menilai: kena brief, hangat/sopan sungguhan, komedi gap bencana vs catatan kecil, fresh.
+Deadline 2026-12-17T22:25Z. GRATIS, deliverable GitHub-backed (repo_url+commit_sha required), blind rounds.
